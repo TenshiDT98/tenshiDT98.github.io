@@ -1,0 +1,57 @@
+button {
+    position: relative;
+    z-index: 1;
+    background-color: transparent;
+    border: none;
+}
+.moreinfo {
+    display: flex;
+    position: relative;
+    top:70%;
+    margin-top: 0.5rem;
+    z-index: 1;
+    max-height: 0px;
+    overflow:hidden;
+    transition: max-height 0.5s ease, padding 0.5s ease;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+
+
+}
+.moreinfo.show {
+    max-height: 500px;
+    padding: 0.5rem 0;
+}
+.content{
+    position: relative;
+    padding:1rem;
+    overflow: hidden;
+    display:flex;
+    flex-direction: column;
+    width: 300px;
+    background-color: #6F00FF;
+    border-radius: 1rem;
+    padding: 3rem;
+    height: 50%;
+    width: 500px;
+    border-radius: 2rem;
+    color: #FFF1F1;
+    min-width: 25%;
+    align-items: center;
+}
+#exptitle {
+    position: relative;
+    font-size:100%;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    width: fit-content;
+    text-align: center;
+    
+}
+.content.expanded {
+  max-height: 1000px;         /* enough to show all content */
+}

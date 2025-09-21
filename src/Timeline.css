@@ -1,0 +1,74 @@
+.timeline{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    pointer-events: none;
+    width: 100%;
+    margin: 2rem auto;
+    font-size: 150%;
+    position: relative;
+    height: fit-content;
+}
+.card-wrapper{
+    position: relative;
+}
+button {
+    background-color: transparent;
+    pointer-events: auto;
+    position: absolute;
+    border:none;
+}
+#exp {
+    padding: 2rem;
+    color: #FFF1F1;
+    font-size: 300%;
+    position: relative;
+    background-color: #6F00FF;
+    border-radius: 1rem;
+    bottom: 75px;
+    opacity: .9;
+    
+}
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 6px;
+  background-color: white;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  margin-left: -3px;
+  top: 150px;
+  height: 85%;
+}
+.container-left {
+    position: relative;
+    color: #FFF1F1;
+    opacity: .9;
+    overflow: hidden;
+    left:-650px;
+    width:40%;
+    height: 25%;
+
+}
+.container-right
+{
+    position:relative;
+    opacity: .9;
+    right: -650px;
+}
+.expandable {
+    background-color: transparent;
+    color: white;
+}
+button {
+    position: relative;
+    z-index: 9999;
+    background-color: transparent;
+}
+#toreferences {
+    position: relative;
+    font-size: 300%;
+    top: 75px;
+}

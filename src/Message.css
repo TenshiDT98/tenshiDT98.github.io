@@ -1,0 +1,38 @@
+@keyframes downward-bounce {
+    0% {
+        transform: translateY(0px)
+    }
+    50% {
+        transform: translateY(10px);
+    }
+    100% {
+        transform: translateY(0px)
+    }
+}
+
+h1 {
+    pointer-events: none;
+    color:white;
+    display: flex;
+    flex-direction: column;
+    z-index: 1;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25%;
+    margin-top: 1rem;
+}
+a {
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    pointer-events: auto;
+}
+.navlink {
+    animation: downward-bounce 1s ease infinite;
+    display: inline-block;
+}
+.navlink:hover{
+    color: rgb(115,0,255);
+}

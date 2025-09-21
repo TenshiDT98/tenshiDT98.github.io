@@ -1,0 +1,28 @@
+@font-face {
+    font-family: Sprint;
+    src: url("/Fonts/Sprintura%20Demo");
+}
+* {
+    font-family: 'Sprint', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+width: fit-content;
+height: 100%;
+display: flex;
+font-family: 'Moon';
+
+}
+.message {
+    z-index: 0;
+}
+.aboutme {
+    z-index: 0;
+    color: white;
+}
+.section {
+    margin-bottom: 20px;
+    padding: 100px;
+}
